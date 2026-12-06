@@ -19,8 +19,8 @@ Before code, I did graphic and motion design, so I care about both a clean syste
 #### GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adamwahyuh&show_icons=true&hide_border=true&count_private=true" alt="Adam's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adamwahyuh&layout=compact&hide_border=true&langs_count=8" alt="Most used languages" />
+  <img src="profile-summary-card-output/default/3-stats.svg" alt="Adam's GitHub stats" />
+  <img src="profile-summary-card-output/default/2-most-commit-language.svg" alt="Most committed languages" />
 </p>
 
 <img src="https://streak-stats.demolab.com?user=adamwahyuh&hide_border=true" alt="GitHub contribution streak" />
