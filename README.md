@@ -96,6 +96,6 @@ More, including design and motion work, is on my [resume](https://adamwahyuh.git
 <img src="https://streak-stats.demolab.com?user=adamwahyuh&hide_border=true" alt="GitHub contribution streak" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamwahyuh/adamwahyuh/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/adamwahyuh/adamwahyuh/output/github-snake.svg" alt="A snake eating my contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamwahyuh/adamwahyuh/output/github-snake-dark.svg?v=1" />
+  <img src="https://raw.githubusercontent.com/adamwahyuh/adamwahyuh/output/github-snake.svg?v=1" alt="A snake eating my contribution graph" />
 </picture>
